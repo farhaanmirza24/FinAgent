@@ -1,3 +1,4 @@
+<img width="1462" height="832" alt="Screenshot 2026-07-15 at 7 27 36 PM" src="https://github.com/user-attachments/assets/490d1b95-bcb8-4baa-88a3-70e004a0f118" />
 # 🧾 FinAgent
 
 An intelligent finance agent for freelancers and small businesses.
