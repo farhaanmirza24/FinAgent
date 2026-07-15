@@ -1,0 +1,6 @@
+{
+  "name": "AI Invoice & Finance Agent",
+  "description": "AI-powered invoice and expense scanner, categorization, automated tax estimator, invoice scheduler, and financial reporting dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
